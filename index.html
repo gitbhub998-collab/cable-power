@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#090804">
+    <meta name="description" content="Test your knowledge of railway power cables.">
+    <title>Power Cabels</title>
+    <link rel="icon" href="power-cabels.png" type="image/png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <a class="brand" href="#" aria-label="Power Cabels">
+            <img class="brand-logo" src="power-cabels.png" alt="Power Cabels">
+        </a>
+    </header>
+
+    <main class="viewport">
+        <div class="assessment-container">
+            <div class="bebo-wrapper">
+                <div class="bebo-bubble" id="bebo-bubble">مرحبا اسمي بيبو جاهز لبدء الاختبار؟</div>
+                <div class="bebo-robot" id="bebo-robot">
+                    <div class="eyes-container">
+                        <div class="eye"></div>
+                        <div class="eye"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="quiz-ui">
+                <div class="card">
+                    <div class="card-header">
+                        <div class="meta-info"><span class="meta-label">KNOWLEDGE CHECK</span><span class="question-count">QUESTION <span id="current-idx">01</span><span class="count-divider">/</span><span id="total-idx">00</span></span></div>
+                    </div>
+
+                    <div class="question-body" id="question-text"></div>
+
+                    <div id="options-container" class="options-grid"></div>
+
+                    <div class="footer-nav">
+                        <div class="nav-actions-right">
+                            <button class="btn-nav" id="btn-prev" onclick="move(-1)">BACK</button>
+                            <button class="btn-nav" id="btn-skip" onclick="move(1)">SKIP</button>
+                            <button class="btn-primary" id="btn-next" onclick="move(1)" disabled>NEXT</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="checkpoint-ui" class="hidden">
+                <div class="card checkpoint-view" aria-live="polite">
+                    <div class="meta-info">SECTION COMPLETE</div>
+                    <h2 id="checkpoint-title" class="checkpoint-title"></h2>
+                    <div id="checkpoint-score" class="checkpoint-score"></div>
+                    <div id="checkpoint-feedback" class="checkpoint-feedback"></div>
+                    <button class="btn-primary btn-full" id="checkpoint-next" onclick="continueAfterCheckpoint()">NEXT</button>
+                </div>
+            </div>
+
+            <div id="results-ui" class="hidden">
+                <div class="card results-view">
+                    <div class="meta-info">ASSESSMENT COMPLETE</div>
+                    <div class="final-pct" id="final-pct">0%</div>
+                    <div class="final-score" id="final-score" dir="rtl" aria-label="0 إجابة صحيحة من 35 سؤال">
+                        <span class="score-label">الإجابات الصحيحة</span>
+                        <bdi class="score-fraction" dir="ltr">
+                            <span id="final-correct">0</span>
+                            <span class="score-divider" aria-hidden="true">/</span>
+                            <span id="final-total">35</span>
+                        </bdi>
+                    </div>
+                    <div class="feedback-container" id="final-feedback">...</div>
+                    <button class="btn-primary btn-full" id="results-action">RESTART ASSESSMENT</button>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer><span class="developer-name">Bilal Mohamed</span></footer>
+
+    <audio id="checkpoint-audio" preload="none"></audio>
+    <audio id="results-audio" preload="none"></audio>
+
+    <script src="quiz-questions.js"></script>
+    <script src="quiz-questions-part2.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
