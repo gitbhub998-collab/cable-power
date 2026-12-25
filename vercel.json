@@ -7,6 +7,7 @@
     { "src": "quiz-questions.js", "use": "@vercel/static" },
     { "src": "quiz-questions-part2.js", "use": "@vercel/static" },
     { "src": "audio/*", "use": "@vercel/static" },
-    { "src": "Logo.jpg", "use": "@vercel/static" }
+    { "src": "Logo.jpg", "use": "@vercel/static" },
+    { "src": "power-cabels.png", "use": "@vercel/static" }
   ]
 }
