@@ -1,6 +1,6 @@
 # Power Cabels
 
-A bilingual English and Arabic quiz with 35 questions about railway power cables. Questions are shuffled each time the page loads. The final result plays a success sound at 85% or higher, and a failure sound below 85%.
+A bilingual English and Arabic quiz with 41 MCQs about railway power cables. Questions are shuffled each time the page loads. The final result plays a success sound at 85% or higher, and a failure sound below 85%.
 
 ## Run locally
 
@@ -11,7 +11,7 @@ Open `index.html` in a browser, or serve the project folder with a local static 
 - `index.html` — quiz page and content structure
 - `style.css` — responsive design and visual styling
 - `script.js` — quiz interactions, scoring, and audio
-- `quiz-questions.js` and `quiz-questions-part2.js` — the 35 quiz questions
+- `quiz-questions.js` and `quiz-questions-part2.js` — the 41 MCQ questions
 - `power-cabels.png` — project logo and favicon
 - `audio/` — final-result and section feedback sounds
 

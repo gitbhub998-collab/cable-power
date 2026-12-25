@@ -378,7 +378,7 @@ function showCheckpoint() {
         .slice(sectionStart, sectionEnd)
         .filter((answer, offset) => answer === quizData[sectionStart + offset].correctAnswer)
         .length;
-    const passed = score > 18;
+    const passed = (score / (sectionEnd - sectionStart)) >= 0.75;
     const messageCategory = passed ? 'success' : 'advice';
 
     document.getElementById('quiz-ui').classList.add('hidden');
@@ -423,7 +423,7 @@ function finish() {
     document.getElementById('final-pct').innerText = pct + '%';
     updateFinalScore(score, quizData.length);
     const fb = document.getElementById('final-feedback');
-    const passed = score > 72;
+    const passed = pct >= 75;
     const category = passed ? 'resultsSuccess' : 'resultsAdvice';
     fb.innerText = getNextBeboMessage(category);
 
